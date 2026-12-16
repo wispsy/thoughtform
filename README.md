@@ -1,4 +1,12 @@
-# Thoughtform
+<table>
+  <tr>
+    <td><img src="https://raw.githubusercontent.com/wispsy/thoughtform/main/docs/assets/thoughtform-avatar.png" width="75" alt="Thoughtform mark" /></td>
+    <td>
+      <h1>Thoughtform</h1>
+      <a href="https://pypi.org/project/thoughtform/"><img src="https://img.shields.io/pypi/v/thoughtform" alt="PyPI version" /></a>
+    </td>
+  </tr>
+</table>
 
 Initial PyPI preview: **0.1.0a1**. The selected optional adapter uses
 published `thoughtformula==0.3.1`. No model weights or datasets are included.
@@ -12,12 +20,19 @@ A `ModelDefinition` names an individual model and its generation policy. A
 may share that model. `Observation`, `Action` and `Policy` work with deterministic
 rules and do not require a model or orchestration framework.
 
+## Quickstart
+
+```sh
+python -m pip install thoughtform==0.1.0a1
+```
+
 ```python
 from thoughtform import Being, GenerationConfig, ModelDefinition
 
 model = ModelDefinition('alice-model', 'thoughtformula', 'caller-owned-checkpoint',
                         GenerationConfig(max_new_tokens=24))
 alice = Being('alice', 'Alice', model=model, goals=('Explore the woods',))
+assert alice.model is model
 ```
 
 For real token inference, install `uv sync --extra thoughtformula`, construct a
