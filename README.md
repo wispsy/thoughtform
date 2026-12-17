@@ -76,3 +76,20 @@ distributed by this package. Hypnosis owns job policy and evaluation.
 `balanced-v2` recipes. Balanced Hero/Hero Coding use width 64, two layers, two
 experts and hidden width 128; actual parameter count depends on the frozen
 vocabulary. Existing pilot constants and artifact identities are unchanged.
+
+### Hero family scales
+
+Scale names describe a model's size class. Model IDs and recipe versions remain
+the keys used in artifacts and lineage.
+
+| General language | Coding specialization | Recipe |
+| --- | --- | --- |
+| Hero Nano | Hero Coding Nano | `balanced-v2`, approximately 240,000 parameters with the session's frozen tokenizer |
+| Hero Micro | Hero Coding Micro | Reserved for measured feasibility |
+| Hero Mini | Hero Coding Mini | Reserved for a qualified larger recipe |
+| Hero Base | Hero Coding Base | Reserved for a qualified reference recipe |
+
+Select future scales using measured parameter counts at the selected vocabulary
+size, optimizer memory, supported context length, and training throughput.
+The existing `hero` and `hero-coding` IDs, `pilot-v1` and `balanced-v2` recipe
+versions, and all prior checkpoint identities retain their recorded values.
