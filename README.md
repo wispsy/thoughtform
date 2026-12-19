@@ -2,8 +2,10 @@
   <tr>
     <td><img src="https://raw.githubusercontent.com/wispsy/thoughtform/main/docs/assets/thoughtform-avatar.png" width="75" alt="Thoughtform mark" /></td>
     <td>
-      <h1>Thoughtform</h1>
-      <a href="https://pypi.org/project/thoughtform/"><img src="https://img.shields.io/pypi/v/thoughtform" alt="PyPI version" /></a>
+      <h1>thoughtform</h1>
+      <a href="https://github.com/wispsy/thoughtform/actions/workflows/tests.yml"><img src="https://img.shields.io/badge/CI%20%F0%9F%8D%91-private-blue" alt="CI 🍑 | private" /></a>
+      <a href="https://pypi.org/project/thoughtform/"><img src="https://img.shields.io/pypi/v/thoughtform" alt="pypi | version" /></a>
+      <a href="#quickstart"><img src="https://img.shields.io/badge/python-3.14%2B-blue" alt="python | 3.14+" /></a>
     </td>
   </tr>
 </table>
@@ -23,8 +25,11 @@ rules and do not require a model or orchestration framework.
 ## Quickstart
 
 ```sh
-python -m pip install thoughtform==0.1.0a1
+python -m pip install thoughtform==0.1.0a2
 ```
+
+In a compatible [Evok](https://github.com/wispsy/evok) project, run
+`ev add thoughtform` followed by `ev install`.
 
 ```python
 from thoughtform import Being, GenerationConfig, ModelDefinition
